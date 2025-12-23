@@ -1,0 +1,71 @@
+We will not be using TITLE-ABS-KEY for the main part of the search string, but only in the NOT part
+
+ACM results:
+90 results with search string and further filtered only to show research articles
+https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=AllField&text1=%28%223D+object*%22+OR+%22point+cloud*%22+OR+%223D+point*%22+OR+mesh*+OR+%22signed+distance+function*%22+OR+SDF+OR+%22FEA+simulation*%22+OR+%22FEM+simulation*%22+OR+%22finite+element+analys*%22+OR+%22finite+element+method*%22+OR+%22deep+drawing%22+OR+%22sheet+metal%22+OR+trimming+OR+springback%29+AND+%28%22deep+learning%22+OR+%22machine+learning%22+OR+%22neural+network*%22+OR+CNN+OR+%22convolutional+neural+network*%22+OR+GNN+OR+%22graph+neural+network*%22+OR+CVAE+OR+%22conditional+variational+autoencoder%22+OR+%22point+cloud+network*%22+OR+%22mesh-based%22+OR+SDF%29+AND+%28%22graph*%22+OR+image*+OR+mesh*+OR+%22point+cloud*%22+OR+SDF+OR+spline*%29+AND+%28accurac*+OR+%22computation+speed%22+OR+MAE+OR+%22mean+absolute+error%22+OR+MSE+OR+%22mean+squared+error%22+OR+RMSE+OR+%22root+mean+squared+error%22+OR+prediction*+OR+visualization*+OR+chart*+OR+%22colour+map*%22+OR+map*%29+AND+%28%22metal+forming%22+OR+%22deep+drawing+process*%22+OR+%22surrogate+model*%22+OR+springback+OR+%22stamping+tool*%22%29&field2=Abstract&text2=NOT+%28medical+OR+biolog*+OR+disease+OR+cancer+OR+molecule*+OR+%22fluid+dynamics%22+OR+CFD+OR+aerodynam*+OR+air*+OR+%22wind+tunnel%22+OR+%22climate+model*%22+OR+astrophysic*+OR+galaxy+OR+star+OR+planet*%29&field3=Title&text3=NOT+%28medical+OR+biolog*+OR+disease+OR+cancer+OR+molecule*+OR+%22fluid+dynamics%22+OR+CFD+OR+aerodynam*+or+air*+OR+%22wind+tunnel%22+OR+%22climate+model*%22+OR+astrophysic*+OR+galaxy+OR+star+OR+planet*%29&startPage=&ContentItemType=research-article
+
+
+Parsifal results:
+350 results (but here TITLE-ABS-KEY was used for the main search string as well otherwise the results were in 10,000)
+
+TITLE-ABS-KEY(("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("graph*" OR image* OR mesh* OR "point cloud*" OR SDF OR spline*) AND ("metal forming" OR "deep drawing process*" OR "surrogate model*" OR springback)) AND NOT TITLE-ABS-KEY(medical OR biolog* OR disease OR cancer OR molecule* OR "fluid dynamics" OR CFD OR aerodynam* OR "wind tunnel" OR "climate model*" OR astrophysic* OR galaxy OR star OR planet*)
+
+
+Springer results
+725 results after further filters on their website which can be further improved
+https://link.springer.com/search?query=%28%223D+object*%22+OR+%22point+cloud*%22+OR+%223D+point*%22+OR+mesh*+OR+%22signed+distance+function*%22+OR+SDF+OR+%22FEA+simulation*%22+OR+%22FEM+simulation*%22+OR+%22finite+element+analys*%22+OR+%22finite+element+method*%22+OR+%22deep+drawing%22+OR+%22sheet+metal%22+OR+trimming+OR+springback%29+AND+%28%22deep+learning%22+OR+%22machine+learning%22+OR+%22neural+network*%22+OR+CNN+OR+%22convolutional+neural+network*%22+OR+GNN+OR+%22graph+neural+network*%22+OR+CVAE+OR+%22conditional+variational+autoencoder%22+OR+%22point+cloud+network*%22+OR+%22mesh-based%22+OR+SDF%29+AND+%28%22graph*%22+OR+image*+OR+mesh*+OR+%22point+cloud*%22+OR+SDF+OR+spline*%29+AND+%28%22metal+forming%22+OR+%22deep+drawing+process*%22+OR+%22surrogate+model*%22+OR+springback%29+AND+NOT+%28medical+OR+biolog*+OR+disease+OR+cancer+OR+molecule*+OR+%22fluid+dynamics%22+OR+CFD+OR+aerodynam*+OR+%22wind+tunnel%22+OR+%22climate+model*%22+OR+astrophysic*+OR+galaxy+OR+star+OR+planet*%29&content-type=Research&dateFrom=&dateTo=&language=En&facet-discipline=%22Engineering%22&facet-discipline=%22Materials+Science%22&facet-discipline=%22Computer+Science%22&facet-discipline=%22Earth+Sciences%22&facet-sub-discipline=%22Mechanical+Engineering%22&facet-sub-discipline=%22Industrial+and+Production+Engineering%22&facet-sub-discipline=%22Computer-Aided+Engineering+%28CAD%2C+CAE%29+and+Design%22&facet-sub-discipline=%22Theoretical+and+Applied+Mechanics%22&facet-sub-discipline=%22Engineering+Design%22&facet-sub-discipline=%22Manufacturing%2C+Machines%2C+Tools%2C+Processes%22&facet-sub-discipline=%22Materials+Science%2C+general%22&facet-sub-discipline=%22Characterization+and+Evaluation+of+Materials%22&facet-sub-discipline=%22Artificial+Intelligence%22&sortBy=relevance
+
+
+ScienceDirect:
+Science direct doesn’t let me put the whole search string and has a cap on the number of boolean operators
+
+
+
+
+Arxiv: cannot handle search a complex search string
+
+
+
+ResearchGate: search string issue
+
+Matec conferences:
+NOT doesn’t work, but without NOT 16 results
+Search string used:
+("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("graph*" OR image* OR mesh* OR "point cloud*" OR SDF OR spline*) AND ("metal forming" OR "deep drawing process*" OR "surrogate model*" OR springback)
+
+
+IOPScience: 595 articles
+NOT doesn’t work
+https://iopscience.iop.org/nsearch?terms=%28%223D+object*%22+OR+%22point+cloud*%22+OR+%223D+point*%22+OR+mesh*+OR+%22signed+distance+function*%22+OR+SDF+OR+%22FEA+simulation*%22+OR+%22FEM+simulation*%22+OR+%22finite+element+analys*%22+OR+%22finite+element+method*%22+OR+%22deep+drawing%22+OR+%22sheet+metal%22+OR+trimming+OR+springback%29+AND+%28%22deep+learning%22+OR+%22machine+learning%22+OR+%22neural+network*%22+OR+CNN+OR+%22convolutional+neural+network*%22+OR+GNN+OR+%22graph+neural+network*%22+OR+CVAE+OR+%22conditional+variational+autoencoder%22+OR+%22point+cloud+network*%22+OR+%22mesh-based%22+OR+SDF%29+AND+%28%22graph*%22+OR+image*+OR+mesh*+OR+%22point+cloud*%22+OR+SDF+OR+spline*%29+AND+%28%22metal+forming%22+OR+%22deep+drawing+process*%22+OR+%22surrogate+model*%22+OR+springback%29
+
+
+IEEEexplore:
+366 results (filtered down by only selecting journals)
+https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=(3D%20object*%20OR%20point%20cloud*%20OR%203D%20point*%20OR%20mesh*%20OR%20signed%20distance%20function*%20OR%20SDF%20OR%20FEA%20simulation*%20OR%20FEM%20simulation*%20OR%20finite%20element%20analys*%20OR%20finite%20element%20method*%20OR%20deep%20drawing%20OR%20sheet%20metal%20OR%20trimming%20OR%20springback)%20AND%20(deep%20learning%20OR%20machine%20learning%20OR%20neural%20network*%20OR%20CNN%20OR%20convolutional%20neural%20network*%20OR%20GNN%20OR%20graph%20neural%20network*%20OR%20CVAE%20OR%20conditional%20variational%20autoencoder%20OR%20point%20cloud%20network*%20OR%20mesh-based%20OR%20SDF)%20AND%20(graph*%20OR%20image*%20OR%20mesh*%20OR%20point%20cloud*%20OR%20SDF%20OR%20spline*)%20AND%20(metal%20forming%20OR%20deep%20drawing%20process*%20OR%20surrogate%20model*%20OR%20springback)%20NOT%20(medical%20OR%20biolog*%20OR%20disease%20OR%20cancer%20OR%20molecule*%20OR%20fluid%20dynamics%20OR%20CFD%20OR%20aerodynam*%20OR%20wind%20tunnel%20OR%20climate%20model*%20OR%20astrophysic*%20OR%20galaxy%20OR%20star%20OR%20planet*)&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&refinements=ContentType:Journals
+
+
+
+Arxiv:
+("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("metal forming" OR "deep drawing process*")
+
+
+
+TITLE-ABS-KEY(("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("graph*" OR image* OR mesh* OR "point cloud*" OR SDF OR spline*) AND (accurac* OR "computation speed" OR MAE OR "mean absolute error" OR MSE OR "mean squared error" OR RMSE OR "root mean squared error" OR prediction* OR visualization* OR chart* OR "colour map*" OR map*) AND ("Shape Representation" OR "metal forming" OR "deep drawing process*" OR "surrogate model*" OR springback OR "stamping tool*")) AND NOT TITLE-ABS-KEY(medical OR biolog* OR disease OR cancer OR molecule* OR "fluid dynamics" OR CFD OR aerodynam* OR "wind tunnel" OR "climate model*" OR astrophysic* OR galaxy OR star OR planet*)
+
+
+Refined:
+TITLE-ABS-KEY(("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("graph*" OR image* OR mesh* OR "point cloud*" OR SDF OR spline*) AND ("metal forming" OR "deep drawing process*" OR "surrogate model*" OR springback)) AND NOT TITLE-ABS-KEY(medical OR biolog* OR disease OR cancer OR molecule* OR "fluid dynamics" OR CFD OR aerodynam* OR "wind tunnel" OR "climate model*" OR astrophysic* OR galaxy OR star OR planet*)
+
+
+Remove TITLE-ABS-KEY if not too many results
+Find number of results in SCOPUS and IEEE Explore and discuss final numbers
+
+Find the results of this search string in the various libraries and give a number back to Sebastian
+
+("3D object*" OR "point cloud*" OR "3D point*" OR mesh* OR "signed distance function*" OR SDF OR "FEA simulation*" OR "FEM simulation*" OR "finite element analys*" OR "finite element method*" OR "deep drawing" OR "sheet metal" OR trimming OR springback) AND ("deep learning" OR "machine learning" OR "neural network*" OR CNN OR "convolutional neural network*" OR GNN OR "graph neural network*" OR CVAE OR "conditional variational autoencoder" OR "point cloud network*" OR "mesh-based" OR SDF) AND ("graph*" OR image* OR mesh* OR "point cloud*" OR SDF OR spline*) AND ("metal forming" OR "deep drawing process*" OR "surrogate model*" OR springback))
+
+ AND 
+
+NOT TITLE-ABS-KEY(medical OR biolog* OR disease OR cancer OR molecule* OR "fluid dynamics" OR CFD OR aerodynam* OR "wind tunnel" OR "climate model*" OR astrophysic* OR galaxy OR star OR planet*)
+
+
